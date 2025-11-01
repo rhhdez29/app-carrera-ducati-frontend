@@ -1,0 +1,77 @@
+<div class="wrap">
+      <mat-card class="card" role="main">
+
+        <!-- HEADER - Logo -->
+        <header class="brand" aria-label="Marca">
+          <img src="assets/logo-marcas.png" alt="Logo de la Marca">
+        </header>
+
+        <!-- PROMO / HERO -->
+        <mat-card-content class="promo" aria-label="Promoción">
+          <img src="assets/login-img.png" alt="Promoción">
+        </mat-card-content>
+
+        <!-- FORM -->
+        <mat-card-content class="form-section" aria-label="Formulario de inicio de sesión">
+          <h2 class="form-title">REGISTRATE</h2>
+
+          <form action="#">
+
+            <!-- Campo de Email -->
+            <mat-form-field appearance="outline">
+              <input matInput type="text" placeholder="Nombre">
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <input matInput type="text" placeholder="Apellidos">
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <input matInput type="email" placeholder="Correo electronico" required autocomplete="email">
+            </mat-form-field>
+            <mat-form-field appearance="outline">
+              <input matInput placeholder="Contraseña">
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <input matInput type="tel" placeholder="Telefono">
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <input matInput type="text" placeholder="Ciudad">
+            </mat-form-field>
+
+            <mat-form-field appearance="outline">
+              <input matInput type="number" placeholder="Edad">
+            </mat-form-field>
+
+
+
+            <mat-card-actions class="register-area">
+              <mat-checkbox></mat-checkbox>
+              <span>Acepto los</span>
+              <a href="#">Terminos y Condiciones</a>
+            </mat-card-actions>
+
+            <!-- Botón de Envío -->
+            <div class="field">
+              <button mat-flat-button class="btn" type="submit">REGISTRARME</button>
+            </div>
+
+          </form>
+        </mat-card-content>
+
+        <mat-divider class="divider"></mat-divider>
+
+        <!-- Área de Registro -->
+        <mat-card-actions class="register-area">
+          <span>¿Ya tienes una cuenta?</span>
+          <a href="/">Inicia Sesion</a>
+        </mat-card-actions>
+
+        <div class="stripe" aria-hidden="true">
+          <img src="assets/liston-img.svg" alt="">
+        </div>
+
+      </mat-card>
+    </div>

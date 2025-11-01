@@ -1,0 +1,55 @@
+<div class="wrap">
+      <mat-card class="card" role="main">
+
+        <!-- HEADER - Logo -->
+        <header class="brand" aria-label="Marca">
+          <img src="assets/logo-marcas.png" alt="Logo de la Marca">
+        </header>
+
+        <!-- PROMO / HERO -->
+        <mat-card-content class="promo" aria-label="Promoción">
+          <img src="assets/login-img.png" alt="Promoción">
+        </mat-card-content>
+
+        <!-- FORM -->
+        <mat-card-content class="form-section" aria-label="Formulario de inicio de sesión">
+          <h2 class="form-title">INICIO DE SESIÓN</h2>
+
+          <form action="#">
+
+            <!-- Campo de Email -->
+            <mat-form-field appearance="outline">
+              <mat-label>Correo electrónico</mat-label>
+              <input matInput id="email" name="email" type="email" placeholder="Correo electrónico" required autocomplete="email">
+            </mat-form-field>
+
+            <!-- Campo de Contraseña -->
+            <mat-form-field appearance="outline">
+              <mat-label>Contraseña</mat-label>
+              <input matInput id="password" name="password" placeholder="Contraseña">
+            </mat-form-field>
+
+            <a class="link-small" href="#">Recupera tu contraseña</a>
+
+            <!-- Botón de Envío -->
+            <div class="field">
+              <button mat-flat-button class="btn" type="submit">INGRESAR</button>
+            </div>
+
+          </form>
+        </mat-card-content>
+
+        <mat-divider class="divider"></mat-divider>
+
+        <!-- Área de Registro -->
+        <mat-card-actions class="register-area">
+          <span>¿Aún no tienes una cuenta?</span>
+          <a href="/registro-usuarios">Regístrate</a>
+        </mat-card-actions>
+
+        <div class="stripe" aria-hidden="true">
+          <img src="assets/liston-img.svg" alt="">
+        </div>
+
+      </mat-card>
+    </div>

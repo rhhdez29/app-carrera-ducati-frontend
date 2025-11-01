@@ -1,0 +1,162 @@
+.wrap {
+  min-height: 100%;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 22px 12px;
+  box-sizing: border-box;
+}
+
+/* Estilos para mat-card para que coincida con .card */
+.card {
+  width: var(--card-width);
+  max-width: calc(100% - 20px);
+  background: #fff;
+  border-radius: 6px;
+  /* Sobrescribimos el padding de mat-card */
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* HEADER / BRAND */
+.brand {
+  padding: 22px 20px 10px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.brand img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* PROMO */
+.promo {
+  padding: 0; /* Remover padding de mat-card-content */
+}
+
+.promo img {
+  width: 100%;
+  display: block; /* Para eliminar espacio inferior */
+}
+
+/* FORM */
+.form-section {
+  padding: 22px 20px 12px;
+
+}
+
+.form-title {
+  margin: 10px 16px 0px;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+/* Estilos para mat-form-field */
+mat-form-field {
+  width: 100%;
+  margin-bottom: 4px;
+
+}
+
+:host ::ng-deep .mat-mdc-form-field-subscript-wrapper {
+    display: none; /* Más agresivo para eliminar el espacio */
+  }
+
+/* Ajustar el color del borde enfocado para que coincida con --primario */
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline-leading,
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline-notch,
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline-trailing {
+    height: auto; /* Ajuste para mat-button */
+}
+
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-floating-label {
+  color: var(--primario) !important;
+}
+
+/* Placeholder del input */
+:host ::ng-deep input.mdc-text-field__input::placeholder {
+    color: #888;
+}
+
+:host ::ng-deep .mat-mdc-form-field-infix{
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+
+input{
+
+  width: 100%;
+  height: 48px;
+
+}
+
+/* Botón principal */
+.btn {
+  display: block;
+  width: 60%;
+  padding: 14px 18px;
+  border-radius: 4px;
+  text-align: center;
+  font-weight: 700;
+  letter-spacing: 1px;
+  font-size: 14px;
+  line-height: 1.2; /* Ajuste para mat-button */
+  height: auto; /* Ajuste para mat-button */
+  background-color: var(--primario);
+  color: var(--gris1);
+}
+
+.field{
+  display: flex;
+  justify-content: center;
+}
+
+/* Divisor */
+.divider {
+  margin: 18px 20px 6px; /* Ajuste para centrar */
+}
+
+/* Área de registro (en mat-card-actions) */
+.register-area {
+  padding: 12px 20px 28px;
+  font-size: 14px;
+  text-align: left;
+  color: var(--texto);
+  display: flex;
+  justify-content: center;
+}
+
+.register-area a {
+  color: var(--primario);
+  font-weight: 800;
+  text-decoration: none;
+  margin-left: 6px;
+}
+
+.stripe {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 28px;
+  overflow: hidden; /* Para que la imagen no se desborde */
+}
+
+.stripe img {
+    height: 100%;
+    width: auto;
+}
+
+/* Media Query */
+@media (min-width: 481px) {
+  :host {
+    background: linear-gradient(#f6f6f6, #f6f6f6);
+  }
+}
